@@ -25,3 +25,4 @@ Notes / limitations
 Works on text-based PDFs. Scanned/image-only PDFs need OCR first (not included here).
 Quality of the summary and MCQs depends on the model you choose — larger models (e.g. llama3.1:70b if your hardware supports it) generally do better.
 Everything runs locally: your lecture content never leaves your machine.
+<img width="1885" height="1068" alt="Screenshot 2026-07-07 212108" src="https://github.com/user-attachments/assets/1d9ac4c8-10a7-4f0e-ba38-745dcdd278eb" />
